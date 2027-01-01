@@ -2,7 +2,7 @@
 
 Open the playable build at https://bay311.github.io/cat-pack-istanbul-preview/
 
-Current visual preview: v0.9. Source: https://github.com/bay311/cat-pack-istanbul/tree/poc/visual-v02 (commit b714f6add1451463c0edcdcc38b847f4de69bc0f).
+Current visual preview: v0.10. Source: https://github.com/bay311/cat-pack-istanbul/tree/poc/visual-v02 (commit 8a30844facfb7c9b8653db841f102ed9d55e85b6).
 
 This repository hosts compiled WebGL2 preview builds only. The original game repository and production GitHub Pages deployment are independent. The single-thread Godot 4.8 loader uses a gzip-compressed WASM payload and an offline-capable service worker. WebGL2 and device performance need testing on actual mobile hardware.
 
