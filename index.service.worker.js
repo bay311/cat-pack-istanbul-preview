@@ -1,5 +1,5 @@
-const CACHE = 'cat-pack-visual-v05';
-const ASSETS = ['./index.html','./index.js','./wasm-loader.js','./index.wasm.bin','./visual-v05.pck','./index.manifest.json','./index.png','./index.icon.png','./index.apple-touch-icon.png','./index.144x144.png','./index.180x180.png','./index.512x512.png','./index.audio.worklet.js','./index.audio.position.worklet.js'];
+const CACHE = 'cat-pack-visual-v06';
+const ASSETS = ['./index.html','./index.js','./wasm-loader.js','./index.wasm.bin','./visual-v06.pck','./index.manifest.json','./index.png','./index.icon.png','./index.apple-touch-icon.png','./index.144x144.png','./index.180x180.png','./index.512x512.png','./index.audio.worklet.js','./index.audio.position.worklet.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(()=>self.skipWaiting()));
 });
